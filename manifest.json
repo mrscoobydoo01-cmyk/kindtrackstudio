@@ -1,0 +1,11 @@
+{
+  "name": "GLP-1 Companion: Log & Meals",
+  "short_name": "GLP-1 Companion",
+  "description": "Private, offline-first injection tracker, site rotation log, meal ideas, and photo diary.",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#0f766e",
+  "icons": []
+}
